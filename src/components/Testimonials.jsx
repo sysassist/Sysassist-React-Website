@@ -235,7 +235,7 @@ const Testimonials = () => {
       // systemUrl: "https://talent-in.com/",
       clientWebsite: "www.talent-in.com/",
       description:
-        "We built a sophisticated bilingual web application for our Omani client Talent In, a dynamic talent acquisition firm specializing in executive search and people development. The platform serves as a comprehensive solution for hunting top talent and acquiring candidates for various industries in the Oman market.",
+        "We built a sophisticated bilingual web application for our Oman client Talent In, a dynamic talent acquisition firm specializing in executive search and people development. The platform serves as a comprehensive solution for hunting top talent and acquiring candidates for various industries in the Oman market.",
       keyCapabilities: [
         "Bilingual interface (Arabic & English) for seamless user experience",
         "Executive search and candidate sourcing module",
@@ -333,11 +333,12 @@ const Testimonials = () => {
       id: 7,
       clientName: "Dar Al Amal",
       clientAlias: "DAAOM",
-      clientWebsite: "https://crm.nettechoman.com/",
-      systemName: "Enterprise Sales CRM & Operations Management Platform",
+      clientWebsite: "https://nettechoman.com",
+      systemName: "Corporate Website, Enterprise Sales CRM & Operations Platform",
       description:
-        "We designed and developed a full-featured, real-time Sales CRM and Enterprise Operations Platform for Dar Al Amal, streamlining end-to-end B2B lead lifecycles, field operations, automated commission payouts, fuel tracking, contract renewals, and financial ledgers into a single unified cloud system.",
+        "We designed and developed a modern corporate website alongside a full-featured, real-time Sales CRM and Enterprise Operations Platform for Dar Al Amal, showcasing their services and digital presence while streamlining end-to-end B2B lead lifecycles, field operations, automated commission payouts, fuel tracking, contract renewals, and financial ledgers into a single unified cloud system.",
       keyCapabilities: [
+        "Modern, responsive corporate website showcasing services, solutions, and online lead capture",
         "Visual sales pipeline and lead management with customizable stages and location-stamped stage history",
         "Automated commission and payout engine with target calculations, eligibility thresholds, acquisition bonuses, recurring commissions, salary deductions, and payout locking workflows",
         "Fleet and fuel log management with mileage tracking, receipt attachments, manager approvals, and consumption analytics",
@@ -356,7 +357,7 @@ const Testimonials = () => {
         "Contabo Cloud Hosting",
       ],
       outcome:
-        "A unified operational command center that replaced manual spreadsheets with automated commission calculation, field geolocation verification, and transparent financial reporting. The platform significantly improved sales representative accountability and reduced monthly payout processing time by over 80%.",
+        "A unified digital presence and operational command center that pairs a client-facing corporate website with an internal CRM—replacing manual spreadsheets with automated commission calculation, field geolocation verification, and transparent financial reporting. The platform significantly improved sales representative accountability and reduced monthly payout processing time by over 80%.",
       image: "/dar-al-amal-crm.jpg",
       testimonialAuthor: "",
       type: "web",
@@ -406,7 +407,43 @@ const Testimonials = () => {
       testimonialAuthor: "",
       type: "web",
       platforms: ["Web"],
-    }
+    },
+    {
+      id: 9,
+      clientName: "National Emlaq Enterprises (Al Emlaq)",
+      clientAlias: "National Emlaq Enterprises",
+      clientLocation: "Oman",
+      clientWebsite: "https://alemlaq.om",
+      systemName: "Bilingual Security & Key Management Platform with AI Assistant",
+      description:
+        "We designed and built a modern, bilingual (English & Arabic) web platform for our Oman client National Emlaq Enterprises, a leading provider of electronic key management (proxSafe), CCTV surveillance, access control, and smart mobile locker systems across Oman. The platform showcases their full hardware and service catalog while automating customer inquiries through an integrated AI assistant and direct email lead delivery.",
+      keyCapabilities: [
+        "Bilingual RTL/LTR interface (Arabic & English) with localized numerals",
+        "Gemini AI-powered 24/7 bilingual chatbot with inline Quick Quote form",
+        "Dynamic product catalog (Key Management, CCTV, Access Control, Smart Lockers)",
+        "Interactive circular hero slider & auto-rotating service hardware galleries",
+        "Direct lead & quotation delivery via Resend email API with branded HTML templates",
+        "Oman client showcase & embedded Seeb, Muscat Google Maps location",
+        "SEO-optimized SSR/SSG architecture with JSON-LD structured data & sitemap",
+        "Server-side session-aware visitor counter & WhatsApp one-click integration",
+      ],
+      techStack: [
+        "Next.js 15",
+        "React 19",
+        "TypeScript",
+        "Tailwind CSS",
+        "next-intl (i18n)",
+        "Google Gemini AI",
+        "Resend API",
+        "SEO / JSON-LD",
+      ],
+      outcome:
+        "A high-converting, Oman-focused digital presence that positions National Emlaq Enterprises beyond basic CCTV into enterprise key management and smart security solutions. The bilingual experience and AI-assisted quote workflow help capture and route client inquiries faster across Muscat and all governorates of Oman.",
+      image: "/alemlaq-platform.jpg",
+      testimonialAuthor: "",
+      type: "web",
+      platforms: ["Web"],
+    },
   ];
 
   // Updated Testimonials with project-specific details

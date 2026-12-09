@@ -9,7 +9,7 @@ export default defineConfig({
   base: '/',
 
   server :{
-    host:"192.168.1.17",
+    host:"192.168.1.18",
     port:5174
   }
 });
